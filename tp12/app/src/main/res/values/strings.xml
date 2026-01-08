@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">tp1</string>
+    <string name="mytext">Welcome to My First Android Application</string>
+</resources>

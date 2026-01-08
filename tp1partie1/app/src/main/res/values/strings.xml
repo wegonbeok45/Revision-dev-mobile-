@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">tp1 partie1</string>
+    <string name="sign_button">Sign in</string>
+    <string name="Date_button">Update Date</string>
+    <string name="User_Name_hint">User Name</string>
+    <string name="Password_hint">Password</string>
+    <string name="Login_text">Login</string>
+    <string name="Password_text">Password</string>
+
+</resources>

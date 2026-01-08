@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">TP2taher</string>
+    <string name="enter_amount_error">Please enter an amount</string>
+    <string name="dinar_to_euro_format">%.2f TND = %.2f EUR</string>
+    <string name="euro_to_dinar_format">%.2f EUR = %.2f TND</string>
+</resources>
